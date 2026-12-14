@@ -1,0 +1,43 @@
+LE DÉLICE — SITIO WEB MULTIPÁGINA
+
+Ahora cada pestaña del menú abre su propio archivo HTML:
+- index.html: Inicio
+- nosotros.html: Nosotros
+- mision-vision.html: Misión y Visión
+- servicios.html: Servicios
+- galeria.html: Galería
+- contacto.html: Contacto
+
+Para visualizar: descomprime el ZIP y abre index.html en Google Chrome. Los enlaces del menú llevan a páginas separadas. Para publicar, sube toda la carpeta completa a Netlify; no subas solamente index.html.
+
+Personaliza los datos de contacto, misión y visión oficiales, redes sociales y WhatsApp antes de entregar. Las imágenes remotas requieren Internet.
+
+
+ACTUALIZACIÓN DE PORTADA:
+La página de inicio ahora funciona como una presentación breve. Los enlaces de Nosotros, Misión y Visión, Servicios y Galería llevan a sus páginas específicas. Los detalles completos permanecen en las páginas internas. Los iconos de Misión y Visión son ilustraciones SVG doradas de la Torre Eiffel y el mapa de Francia, con el mismo espacio y tamaño visual.
+
+ACTUALIZACIÓN SOLICITADA:
+- Se usan los dibujos exactos proporcionados (Torre Eiffel y mapa de Francia) como PNG transparentes, en dorado #D6B77B, en portada y página Misión y Visión.
+- El mapa y enlace abren la vía Calle 25 entre carreras 98 y 100, sector Jardín Plaza, Cali, no una búsqueda del centro comercial. Es una referencia vial cercana; confirma la dirección exacta del restaurante antes de publicarla como dirección oficial.
+- No se inventaron teléfono, horario ni redes sociales porque no fueron suministrados.
+
+
+ACTUALIZAR LOS DATOS DE CONTACTO:
+Abre contacto.html con Bloc de notas o Visual Studio Code. Busca los comentarios "EDITA AQUÍ".
+- Teléfono: cambia "Agrega aquí el número de contacto".
+- Horarios: cambia "Agrega aquí los días y horarios de atención".
+- Redes sociales: cambia "Agrega aquí los enlaces oficiales".
+El botón de WhatsApp queda temporalmente sin un número inventado. Cuando tengas el número, cambia su enlace por https://wa.me/57 seguido del número colombiano sin espacios ni signos.
+La ubicación del mapa conserva como referencia la Calle 25, sector Jardín Plaza, Cali; no representa una dirección comercial exacta confirmada.
+
+
+ACTUALIZACION DE CONTACTO (DATOS DE DEMOSTRACION):
+En contacto.html puedes modificar telefono, WhatsApp, correo, horarios, redes y dirección en la sección contact-info-card. Los datos de contacto actuales son ficticios y se deben reemplazar por datos reales antes de publicar. El mapa ilustrado es decorativo y esquemático, no representa cartografía exacta. El botón de indicaciones abre Google Maps en la referencia de Calle 25 con Carrera 98, sector Jardín Plaza, Cali.
+
+
+NUEVOS AJUSTES DE DISEÑO:
+- Galería: se añadieron 8 espacios fotográficos adicionales en galeria.html (12 en total). Puedes cambiar cada imagen editando las clases .extra1 a .extra8 al final de pages.css.
+- Menú PDF: coloca tu archivo PDF en la misma carpeta raíz del sitio y nómbralo menu.pdf, o cambia el destino href="menu.pdf" en servicios.html por la ruta/enlace de tu PDF.
+- Redes: los iconos enlazan a las páginas principales de Instagram, Facebook y TikTok. Cuando tengas los perfiles oficiales, sustituye las URLs por los enlaces directos de cada perfil.
+- WhatsApp: el botón flotante muestra el logo blanco. Sustituye https://wa.me/57 por https://wa.me/57TU_NUMERO (sin espacios ni signos) en los seis archivos HTML para activar el chat.
+- Portada: el bloque inferior se simplificó para destacar redes y dirigir a la página Contacto, evitando repetir los datos y el mapa de esa pestaña.
